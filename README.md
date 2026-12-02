@@ -11,7 +11,7 @@
 
 ## ✅ Требования
 
-- Python 3.9+ (используется `ThreadPoolExecutor.shutdown(cancel_futures=True)`)
+- Python 3.11+ (используется `ThreadPoolExecutor.shutdown(cancel_futures=True)`)
 - Стандартная библиотека (`hashlib`, `sys`, `concurrent.futures`)
 
 ## 🔎 Использование
