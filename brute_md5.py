@@ -1,3 +1,5 @@
+#!/usr/bin/env python3
+
 import hashlib
 import sys
 from concurrent.futures import ThreadPoolExecutor, as_completed
@@ -74,7 +76,7 @@ def main():
             print(f"Need number of threads to use after --threads")
             sys.exit(1)
 
-    if threads < 1:
+    if threads > 1:
         single_brute_md5(target_hash, wordlist)
     else:
         multi_brute_md5(target_hash, wordlist)
